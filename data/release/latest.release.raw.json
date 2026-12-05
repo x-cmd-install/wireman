@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5782815,
       "digest": "sha256:e67b13139d26607491c612b160223904eb6c2d4134b6d048b709f92f8d97753b",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-28T09:57:53Z",
       "updated_at": "2026-11-28T09:57:53Z",
       "browser_download_url": "https://github.com/preiter93/wireman/releases/download/v0.4.0/wireman-0.4.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6060452,
       "digest": "sha256:3043ab467d9e1f604f0a4120fbe97dae5d2deac759f209eb8882c61f9a4abb14",
-      "download_count": 11,
+      "download_count": 14,
       "created_at": "2026-11-28T09:57:12Z",
       "updated_at": "2026-11-28T09:57:13Z",
       "browser_download_url": "https://github.com/preiter93/wireman/releases/download/v0.4.0/wireman-0.4.0-x86_64-unknown-linux-gnu.tar.gz"
