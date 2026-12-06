@@ -14,15 +14,15 @@ x install wireman
 
 ## Code insight
 
-Total: **13,373** lines of code across **132** files in the top 5 languages.
+Total: **10,621** lines of code across **99** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,769 | 167 | 1,345 | 85 |
+| Rust | 7,616 | 120 | 970 | 66 |
 | Json | 1,370 | 0 | 0 | 3 |
-| Protobuf | 848 | 682 | 315 | 16 |
 | Svelte | 535 | 0 | 40 | 12 |
-| Toml | 360 | 4 | 74 | 16 |
+| Go | 326 | 8 | 53 | 4 |
+| Toml | 313 | 4 | 67 | 14 |
 
 ## Source
 
@@ -33,7 +33,7 @@ Total: **13,373** lines of code across **132** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.0` (2026-11-28)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-05
 - **Assets in release**: 6
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **13,373** lines of code across **132** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 114 · **Open PRs**: 1 · **Closed issues**: 11 · **Open issues**: 2 · **Commits**: 1002
+- **Releases**: 31 · **Merged PRs**: 115 · **Open PRs**: 1 · **Closed issues**: 11 · **Open issues**: 2 · **Commits**: 1004
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 42 | 1 | 0 | 0 | 47 |
-| last60d | 2026-10-06 | 2 | 45 | 1 | 0 | 0 | 50 |
-| 90d | 2026-09-06 | 2 | 45 | 1 | 0 | 0 | 50 |
-| last180d | 2026-06-08 | 4 | 57 | 1 | 0 | 0 | 71 |
-| 360d | 2025-12-10 | 13 | 93 | 1 | 2 | 1 | 223 |
-| last720d | 2024-12-15 | 23 | 100 | 1 | 7 | 2 | 562 |
+| 30d | 2026-11-06 | 2 | 43 | 1 | 0 | 0 | 48 |
+| last60d | 2026-10-07 | 2 | 46 | 1 | 0 | 0 | 50 |
+| 90d | 2026-09-07 | 2 | 46 | 1 | 0 | 0 | 51 |
+| last180d | 2026-06-09 | 4 | 58 | 1 | 0 | 0 | 72 |
+| 360d | 2025-12-11 | 13 | 94 | 1 | 2 | 1 | 224 |
+| last720d | 2024-12-16 | 23 | 101 | 1 | 7 | 2 | 564 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for wireman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:36:08Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:15:43Z._
