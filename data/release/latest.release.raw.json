@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4488905,
       "digest": "sha256:ebc1c7d4e47b8ce0619936baef285c2d2bf51ae61aa407c26360179ed648b7a0",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-07T22:04:21Z",
       "updated_at": "2026-12-07T22:04:21Z",
       "browser_download_url": "https://github.com/preiter93/wireman/releases/download/v0.6.0/wireman-0.6.0-x86_64-pc-windows-msvc.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6095854,
       "digest": "sha256:434ccecd253e377e7706d99df095bb3bf1ce5fb7e958b8589b7eef50ed373887",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-07T22:02:32Z",
       "updated_at": "2026-12-07T22:02:33Z",
       "browser_download_url": "https://github.com/preiter93/wireman/releases/download/v0.6.0/wireman-0.6.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -255,5 +255,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/preiter93/wireman/tarball/v0.6.0",
   "zipball_url": "https://api.github.com/repos/preiter93/wireman/zipball/v0.6.0",
-  "body": ""
+  "body": "",
+  "reactions": {
+    "url": "https://api.github.com/repos/preiter93/wireman/releases/472948340/reactions",
+    "total_count": 4,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 1,
+    "confused": 0,
+    "heart": 1,
+    "rocket": 1,
+    "eyes": 0
+  }
 }
