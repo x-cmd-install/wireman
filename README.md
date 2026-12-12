@@ -38,22 +38,22 @@ Total: **12,254** lines of code across **112** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 184 · **Forks**: 6 · **Open issues**: 13 · **Contributors**: 5
+- **Stars**: 185 · **Forks**: 6 · **Open issues**: 13 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 116 · **Open PRs**: 0 · **Closed issues**: 11 · **Open issues**: 2 · **Commits**: 1073
+- **Releases**: 33 · **Merged PRs**: 116 · **Open PRs**: 1 · **Closed issues**: 11 · **Open issues**: 2 · **Commits**: 1073
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 4 | 44 | 0 | 0 | 0 | 115 |
-| last60d | 2026-10-12 | 4 | 46 | 0 | 0 | 0 | 117 |
-| 90d | 2026-09-12 | 4 | 47 | 0 | 0 | 0 | 118 |
-| last180d | 2026-06-14 | 6 | 59 | 0 | 0 | 0 | 139 |
-| 360d | 2025-12-16 | 15 | 95 | 0 | 2 | 1 | 291 |
-| last720d | 2024-12-21 | 24 | 102 | 0 | 7 | 2 | 561 |
+| 30d | 2026-11-12 | 4 | 44 | 1 | 0 | 0 | 115 |
+| last60d | 2026-10-13 | 4 | 46 | 1 | 0 | 0 | 117 |
+| 90d | 2026-09-13 | 4 | 47 | 1 | 0 | 0 | 118 |
+| last180d | 2026-06-15 | 6 | 59 | 1 | 0 | 0 | 139 |
+| 360d | 2025-12-17 | 15 | 95 | 1 | 2 | 1 | 291 |
+| last720d | 2024-12-22 | 24 | 102 | 1 | 7 | 2 | 561 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for wireman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:53:32Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:31:38Z._
