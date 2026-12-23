@@ -48,12 +48,12 @@ Total: **12,254** lines of code across **112** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 4 | 22 | 2 | 0 | 0 | 77 |
-| last60d | 2026-10-23 | 4 | 44 | 2 | 0 | 0 | 115 |
-| 90d | 2026-09-23 | 4 | 47 | 2 | 0 | 0 | 118 |
-| last180d | 2026-06-25 | 6 | 59 | 2 | 0 | 0 | 139 |
-| 360d | 2025-12-27 | 15 | 91 | 2 | 2 | 1 | 269 |
-| last720d | 2025-01-01 | 22 | 102 | 2 | 7 | 1 | 487 |
+| 30d | 2026-11-23 | 3 | 12 | 2 | 0 | 0 | 77 |
+| last60d | 2026-10-24 | 4 | 44 | 2 | 0 | 0 | 115 |
+| 90d | 2026-09-24 | 4 | 47 | 2 | 0 | 0 | 118 |
+| last180d | 2026-06-26 | 6 | 59 | 2 | 0 | 0 | 139 |
+| 360d | 2025-12-28 | 14 | 91 | 2 | 2 | 1 | 269 |
+| last720d | 2025-01-02 | 21 | 102 | 2 | 7 | 1 | 481 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for wireman lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:15:06Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:39:41Z._
